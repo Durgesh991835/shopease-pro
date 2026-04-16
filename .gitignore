@@ -1,0 +1,38 @@
+# Backend ignores
+backend/vendor/
+backend/.env
+backend/storage/framework/
+backend/storage/logs/
+backend/node_modules/
+backend/.idea/
+backend/.vscode/
+backend/composer.lock
+backend/.phpunit.cache/
+
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.vite/
+frontend/build/
+frontend/.idea/
+frontend/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
